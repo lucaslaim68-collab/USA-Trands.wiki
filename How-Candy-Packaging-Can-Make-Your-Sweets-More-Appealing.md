@@ -25,7 +25,7 @@ Consider using attractive colors, readable typography, creative illustrations, a
 
 Presentation is important, but protection should never be ignored. Candies can be affected by moisture, pressure, heat, and rough handling during transportation.
 
-Durable [Candy Packaging Boxes](https://www.silveredgepackaging.com/product/custom-candy-packaging-wholesale/)can help keep products organized and reduce the risk of crushed or damaged sweets. Depending on the product, you can also consider inserts, dividers, or protective inner packaging to keep individual pieces in place.
+Durable [Candy Packaging Boxes](https://www.silveredgepackaging.com/product/custom-candy-packaging-wholesale/) can help keep products organized and reduce the risk of crushed or damaged sweets. Depending on the product, you can also consider inserts, dividers, or protective inner packaging to keep individual pieces in place.
 
 ## Use Packaging to Tell Your Brand Story
 
